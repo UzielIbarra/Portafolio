@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uziel Ibarra | Ingeniería en Computación</title>
+<meta name="description" content="Portafolio de Uziel Hashid Ibarra Rivas, estudiante de Ingeniería en Computación en CUCEI, Universidad de Guadalajara.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+<style>
+:root{
+  --bg:#0b0f17;--surface:#131a26;--text:#e8edf5;--muted:#9aa7bb;
+  --accent:#4f8cff;--accent2:#22d3a6;--border:#243044;
+}
+@media (prefers-color-scheme:light){
+  :root{--bg:#f6f8fc;--surface:#fff;--text:#0f1724;--muted:#55627a;--accent:#2563eb;--accent2:#0d9f7a;--border:#dbe2ee}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);z-index:10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+nav strong{font-size:1.05rem}
+nav ul{display:flex;gap:18px;list-style:none;font-size:.92rem}
+nav ul a{color:var(--muted)}
+nav ul a:hover{color:var(--text);text-decoration:none}
+header.hero{padding:90px 0 70px}
+.tag{display:inline-block;padding:4px 12px;border:1px solid var(--border);border-radius:999px;color:var(--accent2);font-size:.82rem;margin-bottom:18px}
+h1{font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.15;margin-bottom:16px}
+h1 span{color:var(--accent)}
+.hero p{color:var(--muted);max-width:620px;font-size:1.08rem;margin-bottom:28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:11px 22px;border-radius:10px;font-weight:600;border:1px solid var(--border);color:var(--text);background:var(--surface)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+section{padding:60px 0;border-top:1px solid var(--border)}
+h2{font-size:1.6rem;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:1.1rem}
+.card p{color:var(--muted);font-size:.95rem;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.78rem;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent)}
+.links{display:flex;gap:14px;font-size:.9rem;font-weight:600}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.skills h3{font-size:.95rem;color:var(--accent2);margin-bottom:10px}
+.about{display:grid;gap:14px;max-width:720px}
+.about p{color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:10px}
+.fact{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px}
+.fact b{display:block;font-size:1.05rem}
+.fact small{color:var(--muted)}
+.contact{text-align:center}
+.contact p{color:var(--muted);margin-bottom:24px}
+.contact .btns{justify-content:center}
+footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--border)}
+@media (max-width:600px){nav ul{gap:12px;font-size:.82rem}header.hero{padding:60px 0 50px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <strong>Uziel<span style="color:var(--accent)">.dev</span></strong>
+    <ul>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">● Disponible para prácticas y primer empleo en TI</span>
+    <h1>Hola, soy <span>Uziel Ibarra</span>.<br>Estudiante de Ingeniería en Computación.</h1>
+    <p>Construyo software con Python, JavaScript, SQL y PHP, y tengo base sólida en redes y hardware. Estudio en CUCEI, Universidad de Guadalajara, y busco mi primera oportunidad formal en tecnología en Guadalajara.</p>
+    <div class="btns">
+      <a class="btn primary" href="#proyectos">Ver proyectos</a>
+      <a class="btn" href="https://github.com/UzielIbarra/Reconocimiento-Facial-S.I.V.A" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="#contacto">Contáctame</a>
+    </div>
+  </div>
+</header>
+
+<section id="sobre-mi">
+  <div class="wrap">
+    <h2>Sobre mí</h2>
+    <p class="sub">Lo esencial en pocas líneas.</p>
+    <div class="about">
+      <p>Soy estudiante de Ingeniería en Computación en el CUCEI. Me gusta resolver problemas de punta a punta: desde modelar una base de datos o entrenar un modelo, hasta publicar una página web funcionando.</p>
+      <p>Además de estudiar, trabajo en eventos y servicio de catering. Ahí aprendí a coordinar equipos, cumplir tiempos y atender clientes bajo presión. Son habilidades que llevo directo al trabajo en equipo técnico.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>CUCEI · UdeG</b><small>Ingeniería en Computación</small></div>
+      <div class="fact"><b>Inglés C1 / B2+</b><small>Nivel certificado</small></div>
+      <div class="fact"><b>Cisco · CCNA</b><small>Cursos de redes</small></div>
+      <div class="fact"><b>Guadalajara, Jal.</b><small>México</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos">
+  <div class="wrap">
+    <h2>Proyectos</h2>
+    <p class="sub">Trabajo académico y freelance con resultados reales.</p>
+    <div class="grid">
+
+      <article class="card">
+        <h3>Sitio web para clínica dental</h3>
+        <p>Sitio profesional para Smile Design Clinic, desarrollado como proyecto freelance para un cliente real.</p>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">Vercel</span><span class="chip">Freelance</span></div>
+        <div class="links"><a href="#" target="_blank" rel="noopener">Ver sitio →</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Clasificación EOG con MLP</h3>
+        <p>Proyecto final de Fundamentos de Inteligencia Artificial: clasificación de señales EOG con una red neuronal perceptrón multicapa.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Machine Learning</span><span class="chip">MLP</span></div>
+        <div class="links"><a href="https://github.com/UzielIbarra/eog-mlp-classification" target="_blank" rel="noopener">Repositorio →</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Máquina expendedora (autómata de Moore)</h3>
+        <p>Simulador de máquina expendedora basado en un autómata de Moore, con interfaz gráfica y reporte técnico en LaTeX.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">tkinter</span><span class="chip">Teoría de la Computación</span></div>
+        <div class="links"><a href="#" target="_blank" rel="noopener">Repositorio →</a></div>
+      </article>
+
+      <article class="card">
+        <h3>MyService</h3>
+        <p>Propuesta de marketplace de servicios para Guadalajara, desarrollada para el Proyecto Modular de la carrera.</p>
+        <div class="chips"><span class="chip">Diseño de producto</span><span class="chip">Bases de datos</span><span class="chip">Web</span></div>
+        <div class="links"><a href="#" target="_blank" rel="noopener">Más info →</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Sistema de cotizaciones para catering</h3>
+        <p>Sistema para generar cotizaciones de eventos de mi marca de servicio de meseros y catering.</p>
+        <div class="chips"><span class="chip">Automatización</span><span class="chip">Negocio real</span></div>
+        <div class="links"><a href="#" target="_blank" rel="noopener">Ver proyecto →</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Autómata de pila</h3>
+        <p>Proyecto final de Teoría de la Computación: evolución de la máquina expendedora a un autómata de pila, con simulación en JFLAP.</p>
+        <div class="chips"><span class="chip">JFLAP</span><span class="chip">LaTeX</span><span class="chip">Autómatas</span></div>
+        <div class="links"><a href="#" target="_blank" rel="noopener">Repositorio →</a></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="habilidades">
+  <div class="wrap">
+    <h2>Habilidades</h2>
+    <p class="sub">Lo que uso y lo que domino.</p>
+    <div class="skills">
+      <div class="card"><h3>Lenguajes</h3><div class="chips"><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">SQL</span><span class="chip">PHP</span></div></div>
+      <div class="card"><h3>Web</h3><div class="chips"><span class="chip">HTML / CSS</span><span class="chip">Next.js</span><span class="chip">Vercel</span></div></div>
+      <div class="card"><h3>Redes y hardware</h3><div class="chips"><span class="chip">Cisco / CCNA</span><span class="chip">Ensamble de PC</span><span class="chip">Diagnóstico</span></div></div>
+      <div class="card"><h3>Herramientas</h3><div class="chips"><span class="chip">Git / GitHub</span><span class="chip">LaTeX</span><span class="chip">Canva</span></div></div>
+      <div class="card"><h3>Habilidades blandas</h3><div class="chips"><span class="chip">Trabajo en equipo</span><span class="chip">Coordinación</span><span class="chip">Atención al cliente</span><span class="chip">Inglés C1</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="contact">
+  <div class="wrap">
+    <h2>Trabajemos juntos</h2>
+    <p>Busco mi primera oportunidad formal en TI. Escríbeme y con gusto platicamos.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:uzielibarrarivas@gmail.com">Enviar correo</a>
+      <a class="btn" href="https://github.com/iLaurx" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/uzielibarra/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="/cv.pdf" target="_blank" rel="noopener">Descargar CV</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© <span id="y"></span> Uziel Hashid Ibarra Rivas · Guadalajara, México</div>
+</footer>
+
+<script>document.getElementById("y").textContent=new Date().getFullYear();</script>
+</body>
+</html>
